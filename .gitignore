@@ -1,0 +1,5 @@
+*.zip
+*.exe
+*.pem
+*.key
+.env*
