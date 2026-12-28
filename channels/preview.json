@@ -1,8 +1,8 @@
 {
-  "version": "5.1.0-alpha.3",
-  "sha256": "094f23fb03513fef31d49f4387c586c6c2f9c8debe2004ffbdfb987a850f3c02",
-  "bytes": 75293998,
+  "version": "5.1.0-alpha.4",
+  "sha256": "450e769de6f4218a6eb5137336d09b5cf3d828c768bf489a18247d66560301f1",
+  "bytes": 75294532,
   "chunks": 1,
-  "signature": "BG4IueYlw2gZrEM0pGS60TfIkyM/++MGMk1RiW1CAOddbG9enrZyOJQ1Ai/W3QtWkc+KrgvAacnWt2ggfgnGPg==",
-  "download_url": "https://github.com/hex-logisitcs/hex-tracker-releases/releases/download/v5.1.0-alpha.3/HEX-Tracker-Windows-x64.zip"
+  "signature": "cv7tBznFOEYrEqYLEVnRaclbcQiB5ojSqFUlYd5ZuC3u0NqC0sgVy8L9lMdrgfjj8X3Qx4diwS8LS0CZT6JnQA==",
+  "download_url": "https://github.com/hex-logisitcs/hex-tracker-releases/releases/download/v5.1.0-alpha.4/HEX-Tracker-Windows-x64.zip"
 }
